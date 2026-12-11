@@ -89,13 +89,13 @@ I’m a Computer Engineering graduate with hands-on experience improving large l
     <tr>
       <td align="center" style="border: none;">
         <a href="https://reactjs.org/" style="color: white;">
-          <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React" width="50" height="50"/>
+          <img src="https://devicons.io/devicons/icons/react.svg" alt="React" width="50" height="50"/>
         </a>
         <br>React
       </td>
       <td align="center" style="border: none;">
         <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" style="color: white;">
-          <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="50" height="50"/>
+          <img src="https://devicons.io/devicons/icons/javascript.svg" alt="JavaScript" width="50" height="50"/>
         </a>
         <br>JavaScript
       </td>
@@ -148,7 +148,7 @@ I’m a Computer Engineering graduate with hands-on experience improving large l
   <tbody>
     <tr>
       <td align="center" style="border: none;">
-        <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="MySQL" width="50" height="50"/><br>MySQL
+        <img src="https://devicons.io/devicons/icons/mysql.svg" alt="MySQL" width="50" height="50"/><br>MySQL
       </td>
       <td align="center" style="border: none;">
         <img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" width="50" height="50"/><br>MongoDB
@@ -169,7 +169,7 @@ I’m a Computer Engineering graduate with hands-on experience improving large l
   <tbody>
     <tr>
       <td align="center" style="border: none;">
-        <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="50" height="50"/><br>Python
+        <img src="https://devicons.io/devicons/icons/python.svg" alt="Python" width="50" height="50"/><br>Python
       </td>
       <td align="center" style="border: none;">
         <img src="https://cdn.worldvectorlogo.com/logos/numpy-1.svg" alt="NumPy" width="50" height="50"/><br>NumPy
